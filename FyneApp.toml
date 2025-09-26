@@ -1,0 +1,8 @@
+Website = "https://google.com"
+
+[Details]
+  Icon = "Icon.png"
+  Name = "AirBox"
+  ID = "com.google.app"
+  Version = "1.0.0"
+  Build = 0
