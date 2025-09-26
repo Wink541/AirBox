@@ -30,12 +30,12 @@ func (program *Program) ParseToProcessParam(Env []string) ProcessParam {
 				file = env.GetCmd()
 				hideWindow = true
 			} else {
-				hideWindow = true
+				hideWindow = false
 			}
 		}
 
 	} else {
-		cmdLine = "/K echo `" + file + "not exist !`"
+		cmdLine = "/K echo `" + file + " not exist !`"
 		dir = env.GetSystem32()
 		file = env.GetCmd()
 		hideWindow = false

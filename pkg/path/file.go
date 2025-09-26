@@ -1,7 +1,6 @@
 package path
 
 import (
-	"AirBox/pkg/env"
 	"os"
 	"path/filepath"
 )
@@ -9,13 +8,12 @@ import (
 func Parse(path string) (string, string, bool) {
 	s, err := os.Stat(path)
 	if err != nil {
-		return env.GetSystem32(), env.GetCmd(), false
+		return "", path, false
 	}
 
 	if s.IsDir() {
 		return path, "", true
 	}
-
 	dir, file := filepath.Split(path)
 	return dir, file, true
 }

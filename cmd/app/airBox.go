@@ -11,7 +11,7 @@ import (
 )
 
 func AirBox() {
-	global.Config.Unmarshal("./config.yaml")
+	global.Config.Unmarshal("./config.yml")
 	if !path.IsAbs(global.Config.Tool) {
 		global.Config.Tool = filepath.Join(global.Config.Work, global.Config.Tool)
 	}
